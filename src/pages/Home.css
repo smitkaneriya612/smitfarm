@@ -1,0 +1,131 @@
+.home {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://static.vecteezy.com/system/resources/previews/039/858/888/non_2x/ai-generated-wallpaper-cotton-plantations-cotton-background-realism-horizontal-format-copy-space-photo.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  padding: 20px;
+}
+
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  animation: fadeDown 1s ease;
+}
+
+
+.hero p {
+  max-width: 700px;
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  animation: fadeUp 1.2s ease;
+}
+
+
+.hero button {
+
+  padding: 15px 40px;
+
+  background: #4caf50;
+  color: white;
+
+  border: none;
+  border-radius: 30px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.hero button:hover {
+
+  background: #2e7d32;
+
+  transform: translateY(-5px);
+
+}
+
+
+/* Animation */
+
+@keyframes fadeDown {
+
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+
+  .hero p {
+    font-size: 17px;
+  }
+
+
+  .hero button {
+
+    padding: 12px 30px;
+    font-size: 16px;
+
+  }
+
+}

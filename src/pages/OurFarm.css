@@ -1,0 +1,98 @@
+.farm {
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 8%;
+  background: #f8fff8;
+  text-align: center;
+}
+
+.farm h1 {
+  font-size: 42px;
+  color: #2e7d32;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.farm > p {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+}
+
+
+/* Farm Information Cards */
+
+.farm-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+
+.card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 15px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+  transition: 0.3s ease;
+
+  border-bottom: 5px solid #2e7d32;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 15px 30px rgba(46,125,50,0.25);
+}
+
+
+.card h2 {
+  font-size: 45px;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+
+.card p {
+  font-size: 17px;
+  color: #555;
+}
+
+
+/* Extra Farm Section */
+
+.farm::before {
+  content: "🌱";
+  display: block;
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+
+@media(max-width:768px){
+
+  .farm {
+    padding: 60px 5%;
+  }
+
+
+  .farm h1 {
+    font-size: 32px;
+  }
+
+
+  .farm > p {
+    font-size: 16px;
+  }
+
+
+  .card h2 {
+    font-size: 35px;
+  }
+
+}
